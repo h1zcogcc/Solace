@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Allow: /programme-overview
+Allow: /packages
+Allow: /about
+Allow: /egypt-guide
+Allow: /faq
+Disallow: /apply
+
+Sitemap: https://egypt.solaceco.org/sitemap.xml
